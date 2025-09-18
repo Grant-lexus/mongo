@@ -1,0 +1,17 @@
+[
+    {
+    "nombre":"Laptop Lenovo",
+    "precio":2500000,
+    "stock": 10
+    },
+    {
+    "nombre": "Mouse Inalámbrico",
+    "precio": 80000,
+    "stock": 50
+    },
+    {
+    "nombre": "Teclado Mecánico",
+    "precio": 180000,
+    "stock": 20
+    }
+]
